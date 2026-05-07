@@ -1,3 +1,8 @@
+---
+name: mp-work
+description: Use this skill to collect and query local work activity data via `mp-work` CLI.
+---
+
 # mp-work Skill
 
 Use this skill to collect and query local work activity data via `mp-work` CLI.
